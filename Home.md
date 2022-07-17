@@ -12,6 +12,9 @@ createVehicleCrew _expl1;
 
 
 SUPER GHOSTHAWK
+
+
+
 QS_BOOMAH = "B_Heli_Transport_01_F" createVehicle(position player); 
 QS_BOOMAH setdir 120;
 QS_BOOMAH allowDamage True;
