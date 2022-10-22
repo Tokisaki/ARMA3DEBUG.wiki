@@ -1,5 +1,11 @@
 Welcome to the ARMA3DEBUG wiki!
 
+
+## FireGBU12 with any gun
+if (isNil "B0X_CANN0N_T0GGLE") then { B0X_CANN0N_T0GGLE = 0; }; if (B0X_CANN0N_T0GGLE == 0) then { B0X_CANN0N_T0GGLE = 1; hint parseText "<t color='#FFFFFF' font='TahomaB' size='1' align='center'>Credits to Jme</t><br/>"; ["TaskSucceeded", ["", "Box Cannon Activated"]] call BIS_fnc_showNotification; player addEventHandler ["Fired", { _null = _this spawn { _missile = _this select 6; _VEH = "Bo_GBU12_LGB" createVehicle position player; waitUntil { _VEH attachto [_missile,[0,0,0]]; }; }; }]; } else { B0X_CANN0N_T0GGLE = 0; ["TaskFailed", ["", "Box Cannon Removed"]] call BIS_fnc_showNotification; { deleteVehicle _x; } forEach (position player nearObjects ["Land_CargoBox_V1_F",1000]); player removeEventHandler ["Fired", 0] };
+
+
+## Super Offroad
 QS_BOOMAH = "B_GEN_Offroad_01_comms_F" createVehicle(position player);
 QS_BOOMAH setdir 120; 
 QS_BOOMAH allowDamage True; 
@@ -11,7 +17,7 @@ createVehicleCrew _expl1;
 
 
 
-SUPER GHOSTHAWK
+## SUPER GHOSTHAWK
 
 
 
